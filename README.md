@@ -3,7 +3,6 @@
 # 💡 Lumen Lab
 ### Aydınlatma Kontrol Dersi Laboratuvar & Simülasyon Projesi
 
-![Durum](https://img.shields.io/badge/Durum-Geli%C5%9Ftiriliyor-brightgreen?style=for-the-badge)
 ![Odak](https://img.shields.io/badge/Odak-E%C4%9Fitim%20%26%20Sim%C3%BClasyon-blue?style=for-the-badge)
 ![3B](https://img.shields.io/badge/Teknoloji-3B%20Sim%C3%BClasyon-orange?style=for-the-badge)
 
