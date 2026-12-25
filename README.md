@@ -5,6 +5,7 @@
 
 ![Odak](https://img.shields.io/badge/Odak-E%C4%9Fitim%20%26%20Sim%C3%BClasyon-blue?style=for-the-badge)
 ![3B](https://img.shields.io/badge/Teknoloji-3B%20Sim%C3%BClasyon-orange?style=for-the-badge)
+[![Release](https://img.shields.io/badge/Release-lumenlab-green?style=for-the-badge&logo=github)](https://github.com/66elektronik/Lumen-Lab/releases/tag/lumenlab)
 
 </div>
 
